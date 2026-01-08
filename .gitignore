@@ -1,0 +1,17 @@
+**/*.db
+**/*.db-journal
+**/*.db-shm
+**/*.db-wal
+**/*.png
+**/*.sql
+**/*.sqlite
+**/.ipynb_checkpoints/
+.ir_datasets/
+app/
+node_modules/
+
+# vespaengine
+vespa-apps/
+vespa-config/
+vespa-data/
+vespa-logs/
