@@ -6,6 +6,7 @@
 **/*.sql
 **/*.sqlite
 **/.ipynb_checkpoints/
+**/*__pycache__/
 .ir_datasets/
 app/
 node_modules/
